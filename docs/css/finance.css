@@ -1,0 +1,26 @@
+.stats-finance {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.finance-box {
+  flex: 1;
+  min-width: 180px;
+
+  padding: 1rem;
+  border-radius: 10px;
+
+  background: var(--panel-bg);
+  text-align: center;
+}
+
+.finance-box h4 {
+  margin-bottom: 0.5rem;
+}
+
+.finance-box p {
+  font-size: 1.5rem;
+  font-weight: bold;
+}

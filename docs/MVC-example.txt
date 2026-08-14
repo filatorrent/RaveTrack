@@ -1,0 +1,57 @@
+RaveTrack/
+│
+├── public/
+│   ├── index.php
+│   ├── assets/
+│   │   ├── css/
+│   │   ├── js/
+│   │   └── images/
+│
+├── app/
+│   │
+│   ├── Controllers/
+│   │   ├── AuthController.php
+│   │   ├── EventController.php
+│   │   ├── BudgetController.php
+│   │   ├── ProfileController.php
+│   │   └── DashboardController.php
+│   │
+│   ├── Models/
+│   │   ├── User.php
+│   │   ├── Event.php
+│   │   ├── Expense.php
+│   │   └── Genre.php
+│   │
+│   ├── Views/
+│   │   ├── layouts/
+│   │   │   ├── header.php
+│   │   │   └── footer.php
+│   │   │
+│   │   ├── auth/
+│   │   │   ├── login.php
+│   │   │   └── register.php
+│   │   │
+│   │   ├── events/
+│   │   │   ├── index.php
+│   │   │   ├── create.php
+│   │   │   └── edit.php
+│   │   │
+│   │   ├── profile/
+│   │   │   └── profile.php
+│   │   │
+│   │   └── dashboard/
+│   │       └── dashboard.php
+│   │
+│   ├── Services/
+│   │   ├── EventService.php
+│   │   └── BudgetService.php
+│   │
+│   └── Middleware/
+│       └── AuthMiddleware.php
+│
+├── config/
+│   ├── database.php
+│   └── routes.php
+│
+└── storage/
+    └── uploads/

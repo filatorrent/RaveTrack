@@ -1,0 +1,196 @@
+/* ==== ZÁKLADNÍ STYL CELÉ STRÁNKY ==== */
+:root {
+  /* 🎵 Tag colors podle žánru */
+  --genre-color-dnb: #0077ff; /* Drum and Bass – energická modrá */
+  --genre-color-dubstep: #004b8d; /* Dubstep – tmavší modrá, hluboké basy */
+  --genre-color-hardtechno: #ff1a1a; /* Hard Techno – ostrá červená */
+  --genre-color-techno: #d400ff; /* Techno – fialovo-růžová */
+  --genre-color-tekkno: #ff6600; /* Tekkno – oranžovo-červená, underground vibe */
+  --genre-color-hardcore: #b30000; /* Hardcore – temně červená */
+  --genre-color-house: #00cc88; /* House – svěží zeleno-tyrkysová */
+  --genre-color-rap: #ffaa00; /* Rap – zlatavě žlutá, urban styl */
+  --genre-color-housetek: #00a37a; /* House/Tek – kombinace house a tekkna */
+  --genre-color-unknown: #0000006e; /* Smíšené žánry – neutrální fialová */
+
+  /* 🌍 Ostatní tagy */
+  --location-color: #0000006e; /* město – zelená */
+  --country-color: #0000006e; /* země – fialová */
+  --date-color: #0000006e; /* datum – oranžová */
+  --date-rating: #0000006e; /* datum – oranžová */
+}
+
+.add-event-bar {
+    background-color: #272e40; 
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    height: unset;
+}
+
+.add-event-btn {
+    background-color: #f53540;
+    color: #161a25;
+    border: none;
+    border-radius: 6px;
+    padding: 0.6rem 1.2rem;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.add-event-btn:hover {
+    background-color: #f8000c;
+    transform: scale(1.05);
+}
+
+.filter-event-btn {
+    background-color: #272e40;
+    margin-right: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    overflow: hidden;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.filter-event-btn:hover {
+    background-color: #005fc2;
+    transform: scale(1.05);  
+}
+
+.filter-event-btn img {
+  width: 27px;
+  height: 27px;
+  object-fit: contain; /* zachová poměr stran */
+}
+
+.events li {
+  background-color: #272e40;
+  margin-bottom: 0.8rem;
+  padding: 0.9rem 1rem;
+  border-radius: 8px;
+  color: #eaeaea;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  transition: background-color 0.2s;
+}
+
+.events li:hover {
+  background-color: #353535;
+}
+
+/* pomáha roztáhnout při zoomu  */
+.events li span {
+  flex-grow: 1;
+}
+
+/* === WRAPPER PRO BUTTONY === */
+/* === akční tlačítka v pravo === */
+.events li .actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Skrytí tlačítek ve výchozím stavu */
+.events li button {
+  border: none;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+  border-radius: 5px;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.9rem;
+}
+
+/* Zobrazení tlačítek při hoveru */
+.events li:hover button {
+  opacity: 1;
+  pointer-events: all;
+}
+
+/* === EDIT BUTTON === */
+.events li .edit-btn {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.events li .edit-btn:hover {
+  background-color: #005fc2;
+  transform: scale(1.05);
+}
+
+/* === DELETE BUTTON === */
+.events li .delete-btn {
+  background-color: #ff4d4d;
+  color: #fff;
+}
+
+.events li .delete-btn:hover {
+  background-color: #ff1a1a;
+  transform: scale(1.05);
+}
+
+/* Levá část (texty a tagy) */
+.event-info {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Název akce */
+.event-title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+/* Tagy (žánr, lokace, země, datum) */
+.event-tags {
+  margin-top: 0.8rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* Styl jednotlivých tagů */
+.tag {
+  font-size: 0.85rem;
+  background-color: #444;
+  padding: 0.2rem 0.6rem;
+  border-radius: 5px;
+  opacity: 0.85;
+}
+
+/* Barevné rozlišení podle typu */
+
+.tag.genre {
+  background-color: var(--genre-color-dnb);
+}
+
+.tag.location {
+  background-color: var(--location-color);
+}
+
+.tag.country {
+  background-color: var(--country-color);
+}
+
+.tag.date {
+  background-color: var(--date-color);
+}
+
+.tag.rating {
+  background-color: var(--date-rating);
+  color: gold;
+}

@@ -1,0 +1,84 @@
+main {
+    background-color: #161a25;
+    min-height: calc(100vh - 70px);
+    display: flex;
+    flex-direction: row;
+    padding: 30px;
+    box-shadow: 0 0 30px rgba(255, 0, 255, 0.08), 0 0 60px rgba(0, 255, 255, 0.05);
+}
+
+section h1 {
+    color: white; 
+}
+
+section.section1{
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+    width: 37%;
+    padding: 30px;
+    margin: 0px; 
+    box-shadow: 0 0 30px rgba(255, 0, 255, 0.08), 0 0 60px rgba(0, 255, 255, 0.05);
+}
+
+section.section2 {
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+    width: 63%;
+    padding:30px;
+    margin: 0px; 
+    box-shadow: 0 0 30px rgba(255, 0, 255, 0.08), 0 0 60px rgba(0, 255, 255, 0.05);
+    display: flex;
+}
+
+
+/* SORT MENU STYLY */
+.sort-container, 
+.sort-container * {
+  all: unset; /* Zruší všechny zděděné styly */
+  box-sizing: border-box;
+}
+
+/* Umístění menu relativně k tlačítku */
+.add-event-bar {
+  position: relative; /* pro absolutní umístění menu */
+}
+
+/* Styl menu */
+.sort-container {
+  position: absolute;
+  top: 120%; /* pod tlačítkem */
+  right: 0;  /* zarovnání k pravé straně tlačítka */
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  display: none; /* skryté dokud se neotevře */
+  z-index: 9999;
+  min-width: 160px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  font-family: sans-serif;
+}
+
+/* Label a select */
+.sort-label {
+  display: block;
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.sort-select {
+  color: #333;
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.sort-select:hover {
+  border-color: #0078d7;
+}
+

@@ -1,0 +1,185 @@
+.my-scope * {
+    /* border: 1px solid white; */
+    background-color:#272e40;
+    border-radius: 8px;
+    /* text-decoration: none; */
+    list-style-type: none;
+}
+
+/* .rating-list span {
+  border: 1px solid white;
+} */
+
+
+.section2 {
+    color: #eaeaea;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.stats-section {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+/* horní řádek */
+.stats-finance-label{
+display: flex;
+justify-content: space-between; 
+}
+
+.stats-overview-label{
+display: flex;
+justify-content: space-between;
+}
+
+.stats-general-label{
+display: flex;
+justify-content: space-between;
+}
+
+.stats-overview {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  text-align: center;
+  min-height: 69px;
+}
+
+.overview-box {
+  flex: 1;
+  min-width: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.25rem;
+}
+
+/* ===============================
+B) DISTRIBUTION STATS
+===============================
+Hlavní řádek (donut + column) */
+
+.stats-distribution {
+    display: flex;
+    gap: 2rem;
+    align-items: stretch;
+    min-height: 432px;
+    padding-top: 1rem;
+}
+
+/* LEFT – DONUT */
+.stats-donut {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.donut-chart-placeholder {
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stats-legend {
+  display: flex;
+  text-align: center;
+  flex-direction: row;
+  gap: 1.0rem;
+}
+
+.genrePie {
+  width: 500px;
+  margin: 20px auto;
+}
+
+/* RIGHT – COLUMN STATS */
+.stats-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.stats-box {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* ===============================
+RATING LIST
+=============================== */
+.rating-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+/* ===============================
+GENERIC STATS LIST
+=============================== */
+.stats-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+/* ===============================
+C) TIME STATS
+=============================== */
+.stats-time {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.stats-box.wide {
+  /* flex: 2; */
+  min-width: 280px;
+}
+/* 
+===============================
+PLACEHOLDERS (charts)
+=============================== */
+.chart-placeholder {
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===============================
+RESPONSIVE (MOBILE)
+=============================== */
+@media (max-width: 900px) {
+  .stats-distribution {
+    flex-direction: column;
+  }
+
+  .stats-donut,
+  .stats-column {
+    flex: unset;
+  }
+}
+
+@media (max-width: 600px) {
+  .stats-overview {
+    flex-direction: column;
+  }
+
+  .stats-time {
+    flex-direction: column;
+  }
+} 
+ 
+/* 
+p.overview-value {
+    text-align: center;
+}
+
+p.overview-label {
+    text-align: center;
+} 
